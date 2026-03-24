@@ -1,0 +1,50 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Data — processed outputs (reproducible via notebooks 01-02) ───────────────
+data/processed/*.parquet
+data/processed/*.pkl
+data/processed/*.csv
+# Keep the .gitkeep placeholder
+!data/processed/.gitkeep
+!data/raw/.gitkeep
+
+# ── Raw data — downloaded by kagglehub at runtime; never commit ───────────────
+data/raw/
+
+# ── Model artefacts ───────────────────────────────────────────────────────────
+*.pkl
+*.h5
+*.keras
+*.onnx
+*.joblib
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ── Kaggle credentials — NEVER commit ────────────────────────────────────────
+kaggle.json
+.kaggle/
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+.env

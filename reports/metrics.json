@@ -1,0 +1,37 @@
+{
+  "IsolationForest": {
+    "precision": 0.8684,
+    "recall": 0.9709,
+    "f1": 0.9168,
+    "roc_auc": 0.9928,
+    "pr_auc": 0.9903
+  },
+  "LOF": {
+    "precision": 0.8561,
+    "recall": 0.8284,
+    "f1": 0.842,
+    "roc_auc": 0.9265,
+    "pr_auc": 0.9
+  },
+  "OneClassSVM": {
+    "precision": 0.7691,
+    "recall": 0.2644,
+    "f1": 0.3935,
+    "roc_auc": 0.8262,
+    "pr_auc": 0.6711
+  },
+  "XGBoost": {
+    "precision": 0.9997,
+    "recall": 0.9992,
+    "f1": 0.9995,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0
+  },
+  "Autoencoder": {
+    "precision": 0.9296,
+    "recall": 0.0229,
+    "f1": 0.0446,
+    "roc_auc": 0.9856,
+    "pr_auc": 0.9524
+  }
+}
